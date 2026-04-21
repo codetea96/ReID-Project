@@ -15,6 +15,16 @@ Thumbs.db
 # Windows provenance
 *:Zone.Identifier
 
+# Office docs (presentations)
+*.ppt
+*.pptx
+*.pptm
+*.pps
+*.ppsx
+*.pot
+*.potx
+*.potm
+
 # Large binaries / outputs (keep repo small + avoid leaking private data)
 **/*.pt
 **/*.pth
@@ -28,8 +38,18 @@ Thumbs.db
 image_face_feature/artifacts/
 image_face_feature/data/
 image_face_feature/models/
+image_face_feature/query/
+image_all_feature/data/gallery/*
+!image_all_feature/data/gallery/.gitkeep
+image_all_feature/data/Market-1501-v15.09.15/
+ui_runs/*
+!ui_runs/.gitkeep
+video_all_feature/query/
+video_face_feature/query/
+video_all_feature/data/gallery_persons/*
+!video_all_feature/data/gallery_persons/rename.py
+video_all_feature/data/query_persons/
 
 # Face example images may be private; keep only docs/placeholders
 image_face_feature/face/examples/*
 !image_face_feature/face/examples/README.md
-
